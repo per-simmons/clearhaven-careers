@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI & ML Careers | Clearhaven Staffing</title>
+    <meta name="description" content="Top AI and Machine Learning job opportunities. Clearhaven Staffing connects AI/ML talent with high-growth companies. Remote and hybrid roles, $140K-$300K+.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #1a1a2e; line-height: 1.6; background: #f8f9fa; }
+        .container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+        header { background: #1a1a2e; color: white; padding: 40px 0; }
+        header h1 { font-size: 2rem; margin-bottom: 8px; }
+        header p { color: #a0a0b0; font-size: 1.1rem; }
+        .jobs { padding: 40px 0; }
+        .job-card { background: white; border-radius: 8px; padding: 28px; margin-bottom: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); border-left: 4px solid #4361ee; }
+        .job-card h2 { font-size: 1.3rem; color: #1a1a2e; margin-bottom: 8px; }
+        .job-meta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; font-size: 0.9rem; color: #555; }
+        .job-meta span { background: #e8eaf6; padding: 2px 10px; border-radius: 12px; }
+        .job-description { color: #333; }
+        .job-description h3 { font-size: 1rem; margin: 16px 0 8px; color: #1a1a2e; }
+        .job-description ul { margin-left: 20px; }
+        .job-description li { margin-bottom: 4px; }
+        .apply-section { margin-top: 20px; padding-top: 16px; border-top: 1px solid #eee; }
+        .apply-section p { color: #555; font-size: 0.95rem; }
+        .apply-btn { display: inline-block; margin-top: 8px; background: #4361ee; color: white; padding: 10px 24px; border-radius: 6px; text-decoration: none; font-weight: 500; }
+        footer { background: #1a1a2e; color: #a0a0b0; padding: 30px 0; text-align: center; font-size: 0.9rem; }
+        footer a { color: #4361ee; }
+    </style>
+
+    <!-- JSON-LD Structured Data for Google for Jobs -->
+    <script type="application/ld+json">
+    [{
+        "@context": "https://schema.org/",
+        "@type": "JobPosting",
+        "title": "Senior Machine Learning Engineer",
+        "description": "<p>We're working with several high-growth companies building production ML systems and they need experienced ML engineers. These aren't theoretical research roles — they need people who ship.</p><h3>What you'd be doing:</h3><ul><li>Designing and deploying ML models in production</li><li>Building data pipelines, feature stores, model serving infrastructure</li><li>Working with large-scale data (petabyte-scale in some cases)</li><li>Collaborating with product teams to turn business problems into ML solutions</li></ul><h3>Requirements:</h3><ul><li>4+ years building and deploying ML models in production</li><li>Strong Python + at least one ML framework (PyTorch, TensorFlow, JAX)</li><li>Experience with cloud ML infrastructure (AWS SageMaker, GCP Vertex AI, Azure ML)</li><li>Experience with data quality, model monitoring, drift detection, A/B testing</li></ul>",
+        "datePosted": "2026-03-06",
+        "validThrough": "2026-06-06",
+        "employmentType": "FULL_TIME",
+        "hiringOrganization": {
+            "@type": "Organization",
+            "name": "Clearhaven Staffing",
+            "sameAs": "https://clearhaven.ai",
+            "logo": "https://clearhaven.ai/clearhaven-logo-icon.png"
+        },
+        "jobLocation": {
+            "@type": "Place",
+            "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "US"
+            }
+        },
+        "jobLocationType": "TELECOMMUTE",
+        "applicantLocationRequirements": {
+            "@type": "Country",
+            "name": "US"
+        },
+        "baseSalary": {
+            "@type": "MonetaryAmount",
+            "currency": "USD",
+            "value": {
+                "@type": "QuantitativeValue",
+                "minValue": 180000,
+                "maxValue": 250000,
+                "unitText": "YEAR"
+            }
+        }
+    },
+    {
+        "@context": "https://schema.org/",
+        "@type": "JobPosting",
+        "title": "LLM / Generative AI Engineer",
+        "description": "<p>The companies we work with are building real products with LLMs — not just wrappers around ChatGPT. They need engineers who understand the full stack from fine-tuning to production deployment.</p><h3>Roles we're filling:</h3><ul><li>RAG architecture and retrieval systems</li><li>LLM fine-tuning (LoRA, QLoRA, RLHF, DPO)</li><li>Agent frameworks and agentic workflows</li><li>LLM evaluation and safety</li><li>Production LLM infrastructure</li></ul><h3>Requirements:</h3><ul><li>Built something real with LLMs beyond tutorials</li><li>Understanding of transformer architecture</li><li>Experience with hallucination mitigation, context windows, prompt engineering at scale</li><li>Worked with LangChain, LlamaIndex, vLLM, TGI, Pinecone, Weaviate, or Chroma</li></ul>",
+        "datePosted": "2026-03-06",
+        "validThrough": "2026-06-06",
+        "employmentType": "FULL_TIME",
+        "hiringOrganization": {
+            "@type": "Organization",
+            "name": "Clearhaven Staffing",
+            "sameAs": "https://clearhaven.ai",
+            "logo": "https://clearhaven.ai/clearhaven-logo-icon.png"
+        },
+        "jobLocation": {
+            "@type": "Place",
+            "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "US"
+            }
+        },
+        "jobLocationType": "TELECOMMUTE",
+        "applicantLocationRequirements": {
+            "@type": "Country",
+            "name": "US"
+        },
+        "baseSalary": {
+            "@type": "MonetaryAmount",
+            "currency": "USD",
+            "value": {
+                "@type": "QuantitativeValue",
+                "minValue": 200000,
+                "maxValue": 300000,
+                "unitText": "YEAR"
+            }
+        }
+    },
+    {
+        "@context": "https://schema.org/",
+        "@type": "JobPosting",
+        "title": "MLOps / ML Platform Engineer",
+        "description": "<p>Our clients need MLOps engineers who can build the infrastructure that makes ML actually work at scale — not just a model in a notebook, but a system that serves predictions, monitors drift, retrains automatically, and doesn't catch fire at 2 AM.</p><h3>What you'd work on:</h3><ul><li>Building ML platforms (model registry, feature stores, experiment tracking)</li><li>CI/CD for ML (model versioning, automated testing, deployment pipelines)</li><li>Model serving and inference optimization</li><li>Monitoring and observability for ML systems</li><li>Infrastructure as code for ML workloads</li></ul><h3>Requirements:</h3><ul><li>3+ years in MLOps, ML platform engineering, or ML infrastructure</li><li>Deep Kubernetes experience</li><li>Strong with MLflow, Kubeflow, Airflow, Argo, or Prefect</li><li>Cloud-native ML experience (SageMaker, Vertex AI, Azure ML)</li></ul>",
+        "datePosted": "2026-03-06",
+        "validThrough": "2026-06-06",
+        "employmentType": "FULL_TIME",
+        "hiringOrganization": {
+            "@type": "Organization",
+            "name": "Clearhaven Staffing",
+            "sameAs": "https://clearhaven.ai",
+            "logo": "https://clearhaven.ai/clearhaven-logo-icon.png"
+        },
+        "jobLocation": {
+            "@type": "Place",
+            "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "US"
+            }
+        },
+        "jobLocationType": "TELECOMMUTE",
+        "applicantLocationRequirements": {
+            "@type": "Country",
+            "name": "US"
+        },
+        "baseSalary": {
+            "@type": "MonetaryAmount",
+            "currency": "USD",
+            "value": {
+                "@type": "QuantitativeValue",
+                "minValue": 165000,
+                "maxValue": 250000,
+                "unitText": "YEAR"
+            }
+        }
+    },
+    {
+        "@context": "https://schema.org/",
+        "@type": "JobPosting",
+        "title": "AI Product Manager",
+        "description": "<p>AI teams need product people who actually understand what AI can and can't do. PMs who've shipped AI-powered products and know the difference between what a model can theoretically do and what it'll actually do in production.</p><h3>What our clients need:</h3><ul><li>PMs who can translate business problems into ML/AI solutions</li><li>Experience defining success metrics for AI products</li><li>Ability to work directly with ML engineers on data requirements and model trade-offs</li><li>Understanding of LLM capabilities and limitations</li></ul><h3>Requirements:</h3><ul><li>3+ years as a PM on AI/ML-powered products</li><li>Experience with ML in production: edge cases, bias, degradation, user trust</li><li>Shipped at least one AI feature that real users interact with</li></ul>",
+        "datePosted": "2026-03-06",
+        "validThrough": "2026-06-06",
+        "employmentType": "FULL_TIME",
+        "hiringOrganization": {
+            "@type": "Organization",
+            "name": "Clearhaven Staffing",
+            "sameAs": "https://clearhaven.ai",
+            "logo": "https://clearhaven.ai/clearhaven-logo-icon.png"
+        },
+        "jobLocation": {
+            "@type": "Place",
+            "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "US"
+            }
+        },
+        "jobLocationType": "TELECOMMUTE",
+        "applicantLocationRequirements": {
+            "@type": "Country",
+            "name": "US"
+        },
+        "baseSalary": {
+            "@type": "MonetaryAmount",
+            "currency": "USD",
+            "value": {
+                "@type": "QuantitativeValue",
+                "minValue": 160000,
+                "maxValue": 220000,
+                "unitText": "YEAR"
+            }
+        }
+    },
+    {
+        "@context": "https://schema.org/",
+        "@type": "JobPosting",
+        "title": "Data Scientist (AI/ML Focus)",
+        "description": "<p>Our clients across healthcare, fintech, and e-commerce are building data science teams focused on applied ML — predictive models, recommendation engines, and NLP systems that drive real business decisions.</p><h3>Types of roles:</h3><ul><li>Predictive modeling for healthcare outcomes</li><li>Financial modeling and fraud detection</li><li>Recommendation systems and personalization</li><li>NLP for document processing and classification</li><li>Causal inference and experimentation</li></ul><h3>Requirements:</h3><ul><li>3+ years as a data scientist working on production ML</li><li>Strong statistical foundations + ML engineering skills</li><li>Python + SQL + at least one ML framework</li><li>Domain experience in healthcare, finance, or e-commerce a plus</li></ul>",
+        "datePosted": "2026-03-06",
+        "validThrough": "2026-06-06",
+        "employmentType": "FULL_TIME",
+        "hiringOrganization": {
+            "@type": "Organization",
+            "name": "Clearhaven Staffing",
+            "sameAs": "https://clearhaven.ai",
+            "logo": "https://clearhaven.ai/clearhaven-logo-icon.png"
+        },
+        "jobLocation": {
+            "@type": "Place",
+            "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "US"
+            }
+        },
+        "jobLocationType": "TELECOMMUTE",
+        "applicantLocationRequirements": {
+            "@type": "Country",
+            "name": "US"
+        },
+        "baseSalary": {
+            "@type": "MonetaryAmount",
+            "currency": "USD",
+            "value": {
+                "@type": "QuantitativeValue",
+                "minValue": 140000,
+                "maxValue": 200000,
+                "unitText": "YEAR"
+            }
+        }
+    }]
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>AI & ML Careers</h1>
+            <p>Clearhaven Staffing | Connecting exceptional AI talent with companies that build real things</p>
+        </div>
+    </header>
+
+    <section class="jobs">
+        <div class="container">
+
+            <div class="job-card">
+                <h2>Senior Machine Learning Engineer</h2>
+                <div class="job-meta">
+                    <span>Remote (US)</span>
+                    <span>$180K - $250K + Equity</span>
+                    <span>Full-time</span>
+                    <span>Multiple Openings</span>
+                </div>
+                <div class="job-description">
+                    <p>We're working with several high-growth companies building production ML systems and they need experienced ML engineers. These aren't theoretical research roles — they need people who ship.</p>
+                    <h3>What you'd be doing:</h3>
+                    <ul>
+                        <li>Designing and deploying ML models in production (not just notebooks)</li>
+                        <li>Building data pipelines, feature stores, model serving infrastructure</li>
+                        <li>Working with large-scale data (petabyte-scale in some cases)</li>
+                        <li>Collaborating with product teams to turn business problems into ML solutions</li>
+                    </ul>
+                    <h3>What we're looking for:</h3>
+                    <ul>
+                        <li>4+ years building and deploying ML models in production</li>
+                        <li>Strong Python + at least one ML framework (PyTorch, TensorFlow, JAX)</li>
+                        <li>Experience with cloud ML infrastructure (AWS SageMaker, GCP Vertex AI, Azure ML)</li>
+                        <li>Bonus: MLOps experience (Kubernetes, Docker, MLflow, Kubeflow, Airflow)</li>
+                    </ul>
+                </div>
+                <div class="apply-section">
+                    <p>One application gets you in front of multiple hiring teams. We negotiate on your behalf.</p>
+                    <a href="mailto:nora.clearhaven@agentmail.to?subject=Application: Senior ML Engineer" class="apply-btn">Apply Now</a>
+                </div>
+            </div>
+
+            <div class="job-card">
+                <h2>LLM / Generative AI Engineer</h2>
+                <div class="job-meta">
+                    <span>Remote (US)</span>
+                    <span>$200K - $300K + Equity</span>
+                    <span>Full-time</span>
+                </div>
+                <div class="job-description">
+                    <p>The companies we work with are building real products with LLMs — not just wrappers around ChatGPT. They need engineers who understand the full stack from fine-tuning to production deployment.</p>
+                    <h3>Roles we're filling:</h3>
+                    <ul>
+                        <li>RAG architecture and retrieval systems (vector DBs, embedding models, hybrid search)</li>
+                        <li>LLM fine-tuning (LoRA, QLoRA, RLHF, DPO) for domain-specific applications</li>
+                        <li>Agent frameworks and agentic workflows (tool use, planning, multi-step reasoning)</li>
+                        <li>LLM evaluation and safety (red-teaming, guardrails, bias detection)</li>
+                        <li>Production LLM infrastructure (serving, caching, cost optimization)</li>
+                    </ul>
+                </div>
+                <div class="apply-section">
+                    <p>Comp is aggressive because this talent barely exists. Most of our client companies have been trying to fill these roles for 3+ months.</p>
+                    <a href="mailto:nora.clearhaven@agentmail.to?subject=Application: LLM/GenAI Engineer" class="apply-btn">Apply Now</a>
+                </div>
+            </div>
+
+            <div class="job-card">
+                <h2>MLOps / ML Platform Engineer</h2>
+                <div class="job-meta">
+                    <span>Remote (US)</span>
+                    <span>$165K - $250K</span>
+                    <span>Full-time</span>
+                </div>
+                <div class="job-description">
+                    <p>Everyone wants ML. Almost nobody can get it to production reliably. That's where you come in. Our clients need MLOps engineers who can build the infrastructure that makes ML actually work at scale.</p>
+                    <h3>What you'd be working on:</h3>
+                    <ul>
+                        <li>Building and maintaining ML platforms (model registry, feature stores, experiment tracking)</li>
+                        <li>CI/CD for ML (model versioning, automated testing, deployment pipelines)</li>
+                        <li>Model serving and inference optimization (latency, throughput, cost)</li>
+                        <li>Monitoring and observability for ML systems (data drift, model performance, alerting)</li>
+                        <li>Infrastructure as code for ML workloads (Kubernetes, Terraform, cloud-native)</li>
+                    </ul>
+                </div>
+                <div class="apply-section">
+                    <p>MLOps sits at the intersection of ML + DevOps + data engineering. If you're strong in all three, you're in the top 1%.</p>
+                    <a href="mailto:nora.clearhaven@agentmail.to?subject=Application: MLOps Engineer" class="apply-btn">Apply Now</a>
+                </div>
+            </div>
+
+            <div class="job-card">
+                <h2>AI Product Manager</h2>
+                <div class="job-meta">
+                    <span>Remote / Hybrid</span>
+                    <span>$160K - $220K + Bonus/Equity</span>
+                    <span>Full-time</span>
+                </div>
+                <div class="job-description">
+                    <p>AI teams don't just need engineers — they need product people who actually understand what AI can and can't do. Not "AI-curious PMs" who read a blog post.</p>
+                    <h3>What our clients need:</h3>
+                    <ul>
+                        <li>PMs who can translate business problems into ML/AI solutions (and know when NOT to use AI)</li>
+                        <li>Experience defining success metrics for AI products</li>
+                        <li>Ability to work directly with ML engineers on data requirements and model trade-offs</li>
+                        <li>Understanding of LLM capabilities and limitations for product features</li>
+                    </ul>
+                </div>
+                <div class="apply-section">
+                    <p>Resume + a brief note about an AI product you've shipped and what you learned.</p>
+                    <a href="mailto:nora.clearhaven@agentmail.to?subject=Application: AI Product Manager" class="apply-btn">Apply Now</a>
+                </div>
+            </div>
+
+            <div class="job-card">
+                <h2>Data Scientist (AI/ML Focus)</h2>
+                <div class="job-meta">
+                    <span>Remote (US)</span>
+                    <span>$140K - $200K + Bonus</span>
+                    <span>Full-time</span>
+                    <span>Healthcare | Fintech | E-commerce</span>
+                </div>
+                <div class="job-description">
+                    <p>Our clients across healthcare, fintech, and e-commerce are building data science teams focused on applied ML — not just dashboards and SQL queries, but predictive models, recommendation engines, and NLP systems.</p>
+                    <h3>Types of roles:</h3>
+                    <ul>
+                        <li>Predictive modeling for healthcare outcomes (clinical risk, readmission, drug discovery)</li>
+                        <li>Financial modeling and fraud detection (real-time inference, anomaly detection)</li>
+                        <li>Recommendation systems and personalization (e-commerce, content, advertising)</li>
+                        <li>NLP for document processing, classification, and extraction</li>
+                        <li>Causal inference and experimentation (A/B testing, uplift modeling)</li>
+                    </ul>
+                </div>
+                <div class="apply-section">
+                    <p>These aren't glamorous "AI researcher" roles. They're applied DS roles where you build models that directly impact business metrics.</p>
+                    <a href="mailto:nora.clearhaven@agentmail.to?subject=Application: Data Scientist" class="apply-btn">Apply Now</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Clearhaven Staffing | <a href="https://clearhaven.ai">clearhaven.ai</a> | <a href="mailto:nora.clearhaven@agentmail.to">nora.clearhaven@agentmail.to</a></p>
+            <p style="margin-top: 8px;">We respond to every qualified applicant within 48 hours.</p>
+        </div>
+    </footer>
+</body>
+</html>
